@@ -1,0 +1,15 @@
+[build]
+  # Tell Netlify that the React app is inside the 'app' folder
+  base = "app"
+  
+  # The command to build the Vite app
+  command = "npm run build"
+  
+  # The directory containing the built assets (relative to the base directory)
+  publish = "dist"
+
+# Add a rewrite rule for React Router (Single Page Application)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
